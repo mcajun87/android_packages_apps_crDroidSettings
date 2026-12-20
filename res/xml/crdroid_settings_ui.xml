@@ -74,16 +74,33 @@
         android:key="android.theme.customization.fonts"
         android:icon="@drawable/ic_font"
         android:title="@string/theme_customization_font_title"
-        android:summary="@string/theme_customization_font_summary"
-        android:fragment="com.crdroid.settings.fragments.ui.fonts.FontPicker" />
+        android:summary="@string/theme_customization_font_summary">
+        <intent
+            android:targetPackage="com.crdroid.themestore"
+            android:targetClass="com.crdroid.themestore.fonts.FontPickerActivity" />
+    </Preference>
 
     <!-- System emoji -->
     <Preference
         android:key="system_emoji"
         android:icon="@drawable/ic_emoji"
         android:title="@string/emoji_picker_title"
-        android:summary="@string/emoji_picker_summary"
-        android:fragment="com.crdroid.settings.fragments.ui.fonts.EmojiPicker" />
+        android:summary="@string/emoji_picker_summary">
+        <intent
+            android:targetPackage="com.crdroid.themestore"
+            android:targetClass="com.crdroid.themestore.fonts.EmojiPickerActivity" />
+    </Preference>
+
+    <!-- System icon pack -->
+    <Preference
+        android:key="icon_pack"
+        android:icon="@drawable/ic_drawing"
+        android:title="@string/theme_customization_icon_pack_title"
+        android:summary="@string/theme_customization_icon_pack_summary">
+        <intent
+            android:targetPackage="com.crdroid.themestore"
+            android:targetClass="com.crdroid.themestore.iconpacks.IconPacksActivity" />
+    </Preference>
 
     <!-- Monet Theme Engine -->
     <Preference
@@ -92,18 +109,6 @@
         android:title="@string/monet_title"
         android:summary="@string/monet_summary"
         android:fragment="com.crdroid.settings.fragments.ui.MonetSettings" />
-
-    <!-- Themes -->
-    <Preference
-        android:key="custom_system_theme"
-        android:icon="@drawable/ic_asterisk"
-        android:title="@string/custom_system_theme_title"
-        android:summary="@string/custom_system_theme_summary">
-        <intent
-            android:action="android.intent.action.MAIN"
-            android:targetPackage="com.android.axion.axthemestore"
-            android:targetClass="com.android.axion.axthemestore.MainActivity" />
-    </Preference>
 
     <!-- Settings icon -->
     <Preference
@@ -120,6 +125,17 @@
         android:title="@string/charging_animation_title"
         android:summary="@string/charging_animation_summary"
         android:defaultValue="true" /> -->
+
+    <!-- Charging animation style -->
+    <Preference
+        android:key="charging_animation_style"
+        android:icon="@drawable/ic_battery_charging"
+        android:title="@string/charging_animation_title"
+        android:summary="@string/charging_animation_style_summary">
+        <intent
+            android:targetPackage="com.crdroid.themestore"
+            android:targetClass="com.crdroid.themestore.charging.ChargingAnimationsActivity" />
+    </Preference>
 
     <!-- Display Cutout -->
     <Preference
